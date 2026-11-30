@@ -1,7 +1,7 @@
 # Espace administrateur Vertex Medical Group (Pages CMS : https://app.pagescms.org)
 media:
-  input: images
-  output: images
+  input: ""
+  output: ""
 content:
   - name: site
     label: Contenu du site
